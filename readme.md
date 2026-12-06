@@ -36,6 +36,7 @@ Run these against your own site to find what stops an answer engine from quoting
 - [seo-geo-audit](https://github.com/lireking/seo-geo-audit) - Dependency-free Node crawler combining classic SEO checks with AI-crawler readiness (llms.txt, structured data, bot access) and Core Web Vitals. No install step, no API key.
 - [SEOCORE](https://github.com/codepurse/SEOCORE) - Multi-threaded TypeScript crawler with a rule engine and link-graph analyzer. The heavier option when you need internal-linking and site-architecture data, not just page checks.
 - [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) - Command-line audit with 108 rules across 12 categories, including AI-search and structured-data checks.
+- [citedby-check](https://github.com/citedby-eu/citedby-check) - MIT CLI and GitHub Action that fetches a site the way a crawler does (plain HTTP, no JavaScript) and reports whether AI crawlers are allowed in robots.txt, whether the page text and Organization/Product JSON-LD are readable, with a fix for each failing check. No account or API key. (Disclosure: maintained by the CitedBy team.)
 - [laravel-seo-scanner](https://github.com/backstagephp/laravel-seo-scanner) - Scans Laravel routes from inside the app, so it audits pages that a public crawler cannot reach.
 
 ## Visibility and Citation Monitoring
