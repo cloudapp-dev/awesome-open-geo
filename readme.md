@@ -50,6 +50,7 @@ Measuring whether AI engines actually mention you. This is where the paid-SaaS g
 - [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) - Python stack for monitoring visibility across generative engines, assembled for small teams rather than agencies.
 - [goose-aeo](https://github.com/gooseworks-ai/goose-aeo) - AEO tracking CLI plus dashboard, designed to be driven by a coding agent.
 - [potato](https://github.com/onism1767-creator/potato) - Narrow, fast check of how often a brand is mentioned and cited in web-search answers. Good for a quick read before committing to a full platform.
+- [AI Visibility Checker](https://github.com/thereviewmakers/ai-visibility-checker) - Dependency-free Python CLI that writes customer-style questions from your homepage, asks ChatGPT, Claude, Gemini and Perplexity with your own keys, and explains which competitors were named instead of you.
 
 ## llms.txt Tooling
 
