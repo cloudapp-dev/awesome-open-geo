@@ -61,6 +61,7 @@ Generating and validating the file, rather than hand-maintaining it.
 - [actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) - Crawls a site and emits `llms.txt` as an Apify Actor, which is the practical option when the source is a site you do not control.
 - [LLMTEXT-mcp](https://github.com/janwilmake/LLMTEXT-mcp) - Converts an `llms.txt` into an MCP server, letting agents query your documentation directly instead of scraping it.
 - [mcpdoc](https://github.com/langchain-ai/mcpdoc) - Serves `llms.txt` sources to IDEs and agents over MCP, with the fetch surface deliberately constrained to the domains you list.
+- [llms-txt-validator](https://github.com/nicoceron/llms-txt-validator) - Zero-dependency Node.js CLI and library that validates `/llms.txt` and `/llms-full.txt` against the llmstxt.org format, catches catch-all HTML responses, and verifies every listed link answers.
 
 ## Framework and CMS Integrations
 
