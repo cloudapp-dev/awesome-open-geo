@@ -61,6 +61,7 @@ Generating and validating the file, rather than hand-maintaining it.
 - [actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) - Crawls a site and emits `llms.txt` as an Apify Actor, which is the practical option when the source is a site you do not control.
 - [LLMTEXT-mcp](https://github.com/janwilmake/LLMTEXT-mcp) - Converts an `llms.txt` into an MCP server, letting agents query your documentation directly instead of scraping it.
 - [mcpdoc](https://github.com/langchain-ai/mcpdoc) - Serves `llms.txt` sources to IDEs and agents over MCP, with the fetch surface deliberately constrained to the domains you list.
+- [llms-txt-validator](https://github.com/mateenmateen0086-wq/llms-txt-validator) - Dependency-free Python CLI that validates a local or live `llms.txt` file against the spec, checking the H1 title, summary blockquote, H2 sections and absolute links, so you can catch a malformed file before an AI crawler does.
 
 ## Framework and CMS Integrations
 
