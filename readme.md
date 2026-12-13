@@ -101,6 +101,7 @@ GEO workflows packaged for coding agents. Fast to try, but treat their scoring a
 - [orangeo-ai-visibility-skill](https://github.com/PixelOrange7/orangeo-ai-visibility-skill) - Narrow readiness check over robots.txt, llms.txt, schema, and citation signals. Small enough to read end to end before trusting it.
 - [dev-gtm-claude-skills](https://github.com/Infrasity-Labs/dev-gtm-claude-skills) - GEO and AI-discoverability skills aimed specifically at developer-facing products.
 - [ai-brand-monitor-mcp](https://github.com/khadinakbarlabs/ai-brand-monitor-mcp) - MCP server exposing brand-mention tracking across Perplexity, ChatGPT, Claude, and Gemini to any agent.
+- [seo-geo-rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - Six agent skills that audit a site with a 0-100 score, fix code on a separate branch, prepare free business directory submissions with consent and monitor results from your own data, under the [MIT license](https://github.com/justrank/seo-geo-rankmaxxing/blob/main/LICENSE).
 
 ## Research and Papers
 
