@@ -38,6 +38,8 @@ Run these against your own site to find what stops an answer engine from quoting
 - [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) - Command-line audit with 108 rules across 12 categories, including AI-search and structured-data checks.
 - [laravel-seo-scanner](https://github.com/backstagephp/laravel-seo-scanner) - Scans Laravel routes from inside the app, so it audits pages that a public crawler cannot reach.
 
+- [isready.ai](https://github.com/isreadyai/isreadyai) - MIT CLI that scores a URL from the raw HTML AI crawlers fetch, including per-crawler robots rules and pages that are empty without JavaScript. The hosted dashboard in the same repository is PolyForm Shield.
+
 ## Visibility and Citation Monitoring
 
 Measuring whether AI engines actually mention you. This is where the paid-SaaS gap is widest, and where self-hosting matters most — these tools query models on your behalf, so you pay the inference cost either way.
