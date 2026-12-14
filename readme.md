@@ -49,6 +49,7 @@ Measuring whether AI engines actually mention you. This is where the paid-SaaS g
 - [gego](https://github.com/AI2HU/gego) - Single Go binary that tracks brand visibility across LLMs. The lightest thing to drop on a server when you do not want a full platform.
 - [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) - Python stack for monitoring visibility across generative engines, assembled for small teams rather than agencies.
 - [goose-aeo](https://github.com/gooseworks-ai/goose-aeo) - AEO tracking CLI plus dashboard, designed to be driven by a coding agent.
+- [aeo-audit](https://github.com/eliaseffects/aeo-audit) - Open-source stdlib-only CLI checking whether AI answer engines cite your business, paired with a public 210-site AEO benchmark dataset.
 - [potato](https://github.com/onism1767-creator/potato) - Narrow, fast check of how often a brand is mentioned and cited in web-search answers. Good for a quick read before committing to a full platform.
 
 ## llms.txt Tooling
