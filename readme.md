@@ -91,6 +91,7 @@ You cannot be cited by a crawler you blocked, and you cannot tell whether you we
 - [Anubis](https://github.com/TecharoHQ/anubis) - Proof-of-work reverse proxy that stops scrapers. Listed because access control is a GEO decision: the tools here let you admit the crawlers you want cited by and shed the rest, instead of an all-or-nothing block.
 - [the-great-gpt-firewall](https://github.com/samber/the-great-gpt-firewall) - Tracks which sites restrict AI crawlers. Useful competitive context on how a given sector is actually behaving.
 - [device-detector](https://github.com/matomo-org/device-detector) - Battle-tested user-agent parser with bot definitions, for classifying crawler traffic inside your own analytics pipeline.
+- [shubi](https://github.com/tryshubi/shubi) - Node CLI that joins your access logs to a site crawl and verifies AI crawler hits against the IP ranges OpenAI, Anthropic, Perplexity, Google and Bing publish, so you see which pages AI bots really fetched and which they never read. Its `--probe-bots` mode also catches CDN or firewall rules that turn AI crawlers away even when robots.txt allows them.
 
 ## Agent Skills and MCP Servers
 
