@@ -37,6 +37,7 @@ Run these against your own site to find what stops an answer engine from quoting
 - [SEOCORE](https://github.com/codepurse/SEOCORE) - Multi-threaded TypeScript crawler with a rule engine and link-graph analyzer. The heavier option when you need internal-linking and site-architecture data, not just page checks.
 - [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) - Command-line audit with 108 rules across 12 categories, including AI-search and structured-data checks.
 - [laravel-seo-scanner](https://github.com/backstagephp/laravel-seo-scanner) - Scans Laravel routes from inside the app, so it audits pages that a public crawler cannot reach.
+- [arabic-ai-search-visibility](https://github.com/markenity/arabic-ai-search-visibility) - Dependency-free Node checker for what general auditors miss on Arabic and bilingual sites: `dir="rtl"`, Arabic titles, reciprocal Arabic and English `hreflang` pairs, and Arabic plus Latin brand names in Organization schema. Ships with citation data from 45 Arabic AI search answers and a repeatable measurement method.
 
 ## Visibility and Citation Monitoring
 
