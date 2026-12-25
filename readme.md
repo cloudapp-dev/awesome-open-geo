@@ -37,6 +37,7 @@ Run these against your own site to find what stops an answer engine from quoting
 - [SEOCORE](https://github.com/codepurse/SEOCORE) - Multi-threaded TypeScript crawler with a rule engine and link-graph analyzer. The heavier option when you need internal-linking and site-architecture data, not just page checks.
 - [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) - Command-line audit with 108 rules across 12 categories, including AI-search and structured-data checks.
 - [laravel-seo-scanner](https://github.com/backstagephp/laravel-seo-scanner) - Scans Laravel routes from inside the app, so it audits pages that a public crawler cannot reach.
+- [citedmetrics-check](https://github.com/kingymon1/citedmetrics-check) - Zero-dependency Node.js CLI and GitHub Action auditing RFC-9309 robots.txt rules across 16 named AI crawlers (splitting live retrieval bots like OAI-SearchBot and PerplexityBot from GPTBot), JavaScript-off SSR HTML parity, commercial JSON-LD schema, and `/llms.txt` headers with redirect-hop DNS SSRF protection.
 
 ## Visibility and Citation Monitoring
 
