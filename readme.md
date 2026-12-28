@@ -37,6 +37,7 @@ Run these against your own site to find what stops an answer engine from quoting
 - [SEOCORE](https://github.com/codepurse/SEOCORE) - Multi-threaded TypeScript crawler with a rule engine and link-graph analyzer. The heavier option when you need internal-linking and site-architecture data, not just page checks.
 - [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) - Command-line audit with 108 rules across 12 categories, including AI-search and structured-data checks.
 - [laravel-seo-scanner](https://github.com/backstagephp/laravel-seo-scanner) - Scans Laravel routes from inside the app, so it audits pages that a public crawler cannot reach.
+- [AI Visibility Checker](https://github.com/sangda/ai-visibility-checker) - Browser-only checker that parses a pasted robots.txt against RFC 9309 for 10 AI search and training crawlers, returning per-bot verdicts, a ready-to-paste fixed robots.txt, and an llms.txt template. A single static HTML file with no backend, so it runs from disk or any static host.
 
 ## Visibility and Citation Monitoring
 
