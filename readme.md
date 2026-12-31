@@ -119,6 +119,7 @@ The evidence base. Worth reading before trusting any tool's score, since most sc
 - [llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub) - The largest directory of sites that publish `llms.txt`, useful both as adoption data and as a source of real-world examples.
 - [Awesome llms.txt](https://github.com/SecretiveShell/Awesome-llms-txt) - Index of `llms.txt` files across the web, structured as seed data for crawling.
 - [GEO research hub](https://github.com/Wu-beining/generative-engine-optimization-research-hub) - Running bibliography of GEO, AEO, and AIO papers, updated more often than any published survey.
+- [NiubiGEO Open AI Visibility Benchmark Dataset](https://github.com/Albert-Weasker/awesome-geo-benchmarks) - Empirical CSV and JSON dataset measuring ChatGPT and Perplexity mention rates, #1 pick rates, and own-vs-rival cited URLs across 85+ SaaS and AI brands (2,377 live answers and 15,720 cited pages, mirrored on Zenodo and Hugging Face).
 
 ## Related Lists
 
